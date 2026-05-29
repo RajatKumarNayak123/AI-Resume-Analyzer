@@ -1,0 +1,140 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+}
+
+.subtitle { color: #94a3b8; margin-bottom: 32px; font-size: 0.95rem; }
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.role-selector { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+
+.role-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1.5px solid #334155;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+.role-btn.active { background: #3b82f6; border-color: #3b82f6; color: #fff; }
+
+.upload-area {
+  border: 2px dashed #334155;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 16px;
+}
+.upload-area:hover, .upload-area.dragging { border-color: #3b82f6; background: #1e3a5f22; }
+.upload-area .icon { font-size: 2.5rem; margin-bottom: 8px; }
+.upload-area p { color: #64748b; font-size: 0.9rem; }
+.upload-area .filename { color: #60a5fa; font-weight: 500; margin-top: 6px; }
+
+textarea {
+  width: 100%;
+  background: #0f172a;
+  border: 1.5px solid #334155;
+  border-radius: 10px;
+  color: #e2e8f0;
+  padding: 14px;
+  font-size: 0.88rem;
+  resize: vertical;
+  min-height: 120px;
+  outline: none;
+  transition: border 0.2s;
+}
+textarea:focus { border-color: #3b82f6; }
+
+.analyze-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: opacity 0.2s;
+}
+.analyze-btn:hover { opacity: 0.9; }
+.analyze-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.score-circle {
+  width: 110px; height: 110px;
+  border-radius: 50%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  font-size: 1.8rem; font-weight: 800;
+  border: 5px solid;
+  margin: 0 auto 20px;
+}
+
+.score-great { border-color: #22c55e; color: #22c55e; }
+.score-ok    { border-color: #f59e0b; color: #f59e0b; }
+.score-low   { border-color: #ef4444; color: #ef4444; }
+
+.section-label { font-size: 0.8rem; font-weight: 700; color: #94a3b8; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+
+.progress-row { margin-bottom: 14px; }
+.progress-row .label { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 5px; }
+.progress-bar { background: #0f172a; border-radius: 8px; height: 8px; overflow: hidden; }
+.progress-fill { height: 100%; border-radius: 8px; transition: width 1s ease; }
+.fill-green  { background: linear-gradient(90deg, #22c55e, #4ade80); }
+.fill-yellow { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+.fill-red    { background: linear-gradient(90deg, #ef4444, #f87171); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
+.chip {
+  padding: 4px 12px; border-radius: 20px;
+  font-size: 0.78rem; font-weight: 500;
+}
+.chip-green  { background: #14532d44; color: #4ade80; border: 1px solid #16a34a44; }
+.chip-red    { background: #450a0a44; color: #f87171; border: 1px solid #b91c1c44; }
+.chip-blue   { background: #1e3a5f44; color: #60a5fa; border: 1px solid #1d4ed844; }
+
+.suggestion {
+  display: flex; gap: 10px; align-items: flex-start;
+  background: #0f172a; border-radius: 10px;
+  padding: 12px 14px; margin-bottom: 8px;
+  border-left: 3px solid #3b82f6;
+  font-size: 0.88rem; line-height: 1.5;
+}
+
+.sections-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.section-item { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; }
+
+.loading { text-align: center; padding: 40px; color: #60a5fa; }
+.spinner { width: 40px; height: 40px; border: 3px solid #1e293b; border-top-color: #3b82f6; border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 16px; }
+@keyframes spin { to { transform: rotate(360deg); } }
