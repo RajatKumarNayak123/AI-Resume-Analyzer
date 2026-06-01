@@ -40,35 +40,34 @@
 
 ## 🧠 How the AI/ML Works
 
-```
+```text
 Resume Text
-│
-▼
+     │
+     ▼
 ┌─────────────────────────────┐
 │     Text Preprocessing      │
 │  (NLTK tokenization,        │
 │   stopword removal,         │
 │   regex cleaning)           │
 └─────────────┬───────────────┘
-│
-▼
+              │
+              ▼
 ┌─────────────────────────────┐
 │    TF-IDF Vectorization     │
 │  (scikit-learn)             │
 │  Resume → vector            │
 │  Ideal Profile → vector     │
 └─────────────┬───────────────┘
-│
-▼
+              │
+              ▼
 ┌─────────────────────────────┐
 │    Cosine Similarity        │
 │  Measures how close         │
 │  resume is to ideal role    │
 └─────────────┬───────────────┘
-│
-▼
-ATS SCORE
-
+              │
+              ▼
+         ATS SCORE
 ```
 
 ### Scoring Formula (Weighted Average):
@@ -120,6 +119,8 @@ Frontend runs on: `http://localhost:5173`
 ---
 
 ## 📁 Project Structure
+
+```text
 resume-analyzer/
 ├── backend/
 │   ├── app.py              # Flask API endpoints
@@ -131,6 +132,7 @@ resume-analyzer/
 │       └── index.css       # Styling with dark/light mode
 ├── screenshots/            # Project screenshots
 └── README.md
+```
 
 ---
 
