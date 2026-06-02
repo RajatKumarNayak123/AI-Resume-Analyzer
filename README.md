@@ -103,17 +103,19 @@ Frontend runs on: `http://localhost:5173`
 ---
 
 ## 📁 Project Structure
-resume-analyzer/
-├── backend/
-│   ├── app.py              # Flask API endpoints
-│   ├── analyzer.py         # AI/ML engine (TF-IDF, NLP, scoring)
-│   └── requirements.txt    # Python dependencies
-├── frontend/
-│   └── src/
-│       ├── App.jsx         # Main React component
-│       └── index.css       # Styling with dark/light mode
-├── screenshots/            # Project screenshots
-└── README.md
+
+**Backend**
+- `app.py` — Flask API endpoints
+- `analyzer.py` — AI/ML engine (TF-IDF, NLP, scoring)
+- `requirements.txt` — Python dependencies
+
+**Frontend**
+- `src/App.jsx` — Main React component
+- `src/index.css` — Styling with dark/light mode
+
+**Other**
+- `screenshots/` — Project screenshots
+- `README.md` — Project documentation
 
 ---
 
