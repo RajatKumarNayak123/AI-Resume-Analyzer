@@ -41,33 +41,11 @@
 ## 🧠 How the AI/ML Works
 
 ```text
-Resume Text
-     │
-     ▼
-┌─────────────────────────────┐
-│     Text Preprocessing      │
-│  (NLTK tokenization,        │
-│   stopword removal,         │
-│   regex cleaning)           │
-└─────────────┬───────────────┘
-              │
-              ▼
-┌─────────────────────────────┐
-│    TF-IDF Vectorization     │
-│  (scikit-learn)             │
-│  Resume → vector            │
-│  Ideal Profile → vector     │
-└─────────────┬───────────────┘
-              │
-              ▼
-┌─────────────────────────────┐
-│    Cosine Similarity        │
-│  Measures how close         │
-│  resume is to ideal role    │
-└─────────────┬───────────────┘
-              │
-              ▼
-         ATS SCORE
+1. Resume Text Input
+2. Text Preprocessing     → NLTK tokenization, stopword removal, regex cleaning
+3. TF-IDF Vectorization   → scikit-learn (Resume → vector, Ideal Profile → vector)
+4. Cosine Similarity      → Measures how close resume is to ideal role
+5. ATS SCORE              → Weighted final score out of 100
 ```
 
 ### Scoring Formula (Weighted Average):
@@ -123,14 +101,14 @@ Frontend runs on: `http://localhost:5173`
 ```text
 resume-analyzer/
 ├── backend/
-│   ├── app.py              # Flask API endpoints
-│   ├── analyzer.py         # AI/ML engine (TF-IDF, NLP, scoring)
-│   └── requirements.txt    # Python dependencies
+│   ├── app.py               Flask API endpoints
+│   ├── analyzer.py          AI/ML engine (TF-IDF, NLP, scoring)
+│   └── requirements.txt     Python dependencies
 ├── frontend/
 │   └── src/
-│       ├── App.jsx         # Main React component
-│       └── index.css       # Styling with dark/light mode
-├── screenshots/            # Project screenshots
+│       ├── App.jsx          Main React component
+│       └── index.css        Styling with dark/light mode
+├── screenshots/             Project screenshots
 └── README.md
 ```
 
@@ -155,4 +133,4 @@ Built by **Rajat Kumar Nayak** — Full-Stack Developer & AI/ML Enthusiast
 
 ---
 
-⭐ **If you found this useful, please star this repository!**
+⭐ **If you found this useful, please star this repository!** 
