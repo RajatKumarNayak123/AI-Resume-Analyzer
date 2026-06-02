@@ -40,33 +40,35 @@
 
 ## 🧠 How the AI/ML Works
 
-Resume Text
-│
-▼
+         Resume Text
+              │
+              ▼
 ┌─────────────────────────────┐
 │     Text Preprocessing      │
 │  (NLTK tokenization,        │
 │   stopword removal,         │
 │   regex cleaning)           │
 └─────────────┬───────────────┘
-│
-▼
+              │
+              ▼
 ┌─────────────────────────────┐
 │    TF-IDF Vectorization     │
 │  (scikit-learn)             │
 │  Resume → vector            │
 │  Ideal Profile → vector     │
 └─────────────┬───────────────┘
-│
-▼
+              │
+              ▼
 ┌─────────────────────────────┐
 │    Cosine Similarity        │
 │  Measures how close         │
 │  resume is to ideal role    │
 └─────────────┬───────────────┘
-│
-▼
-ATS SCORE
+              │
+              ▼
+          ATS SCORE
+
+
 
 ### Scoring Formula (Weighted Average):
 | Parameter | Weight |
@@ -78,6 +80,7 @@ ATS SCORE
 | Resume Length | 10% |
 
 ---
+
 
 ## 🛠️ Tech Stack
 
@@ -91,6 +94,7 @@ ATS SCORE
 | **Styling** | Pure CSS with Dark/Light Mode |
 
 ---
+
 
 ## ⚙️ Run Locally
 
