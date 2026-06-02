@@ -40,33 +40,15 @@
 
 ## 🧠 How the AI/ML Works
 
-         Resume Text
-              │
-              ▼
-┌─────────────────────────────┐
-│     Text Preprocessing      │
-│  (NLTK tokenization,        │
-│   stopword removal,         │
-│   regex cleaning)           │
-└─────────────┬───────────────┘
-              │
-              ▼
-┌─────────────────────────────┐
-│    TF-IDF Vectorization     │
-│  (scikit-learn)             │
-│  Resume → vector            │
-│  Ideal Profile → vector     │
-└─────────────┬───────────────┘
-              │
-              ▼
-┌─────────────────────────────┐
-│    Cosine Similarity        │
-│  Measures how close         │
-│  resume is to ideal role    │
-└─────────────┬───────────────┘
-              │
-              ▼
-          ATS SCORE
+**Step 1** → Resume text extracted from PDF using PyPDF2
+
+**Step 2** → Text cleaned using NLTK (tokenization, stopword removal)
+
+**Step 3** → TF-IDF Vectorization converts resume & ideal profile into vectors (scikit-learn)
+
+**Step 4** → Cosine Similarity measures how close resume is to target role
+
+**Step 5** → Weighted average gives final ATS Score out of 100
 
 
 
